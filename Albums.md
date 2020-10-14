@@ -66,4 +66,4 @@ Aqui deixarem els albums mes reconeguts:
 
 *Cançó a destacar: [Sonic Blaster](https://www.youtube.com/watch?v=IvYD-HLAl8E&ab_channel=dbm4794)*
 
-Tornar a la pagina de [Informació](https://github.com/AlbertTorres2B/GitHub_AlbertTorres_2B/wiki)
+Tornar a la pagina de [Informació](https://github.com/AlbertTorres2B/GitHub_AlbertTorres_2B/wiki/Info)
